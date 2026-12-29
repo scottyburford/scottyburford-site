@@ -1,24 +1,22 @@
-# build output
-dist/
-# generated types
-.astro/
+node_modules
+dist
+.astro
+.emdash/migrations.json
+uploads
+data.db
 
-# dependencies
-node_modules/
-
-# logs
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-
-
-# environment variables
+# Environment / Wrangler secrets
 .env
-.env.production
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
 
-# macOS-specific files
-.DS_Store
+# Local Workers state (D1/R2/KV)
+.wrangler
 
-# jetbrains setting folder
-.idea/
+# Local agent settings
+.claude/settings.local.json
+
+# Lighthouse CI reports
+.lighthouseci
