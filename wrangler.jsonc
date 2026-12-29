@@ -16,6 +16,7 @@
 			"binding": "DB",
 			"database_name": "masthead",
 			"database_id": "b94ef8df-242f-47f7-9adb-0fd769d0f3fe",
+			"migrations_dir": "../../migrations",
 		},
 	],
 	"r2_buckets": [
